@@ -1,0 +1,42 @@
+# Bytecode and compiled files 
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Dotenv file (secrets)
+.env
+
+# Spotify cache
+.spotify_cache
+
+# SQLite database file
+*.db
+*.sqlite3
+
+# Logs and temporary files
+*.log
+*.tmp
+.DS_Store
+.cache
+
+# Uploaded data
+uploads/
+data/
+
+# Dash local storage (if any dumps)
+*.json
+
+# IDE/editor folders
+.vscode/
+.idea/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
