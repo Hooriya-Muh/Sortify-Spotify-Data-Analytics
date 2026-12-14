@@ -1,0 +1,20 @@
+# Core Libraries
+pandas
+numpy
+mysql-connector-python
+
+# Web-Framework & Dash
+Flask
+dash
+dash-uploader
+dash-bootstrap-components>=1.0.0
+
+# Spotify API
+spotipy
+
+# Env-file support (optional)
+python-dotenv
+
+# HTTP & JSON
+requests
+json5
